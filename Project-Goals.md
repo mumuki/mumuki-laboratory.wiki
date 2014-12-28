@@ -7,6 +7,8 @@ Project Goals
 
 ## Simple
 
+Mumuki does not want to save the world. Instead, it is aimed to resolve a simple problem - allow you to practice your programming skills - in a simple way. Following Unix Philosophy,  Mumuki does one thing and does it well. 
+
 ## Collaborative
 
 # Fine Grained Goals
