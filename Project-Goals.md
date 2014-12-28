@@ -15,6 +15,7 @@ Mumuki does not want to save the world. Instead, it is aimed to resolve a simple
 
 ## Strong git and github integration
 
+## Multilingual
 
 ## Do not reinvent the wheel
 
