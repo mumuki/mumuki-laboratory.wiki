@@ -21,7 +21,9 @@ We recommend using a version manager, particullary [rbenv](https://github.com/ss
 
 ## Installing PostgreSQL
 
-TODO
+```
+sudo apt-get install postgresql
+```
 
 ## Installing Haskell Platform 
 
@@ -36,7 +38,7 @@ cabal update
 
 # Installing in cloud9
 
-If you are too lazy to setup you own development environment from scratch, or if you use Windows, cloud9 may be a good choice. 
+If you are too lazy to setup you own development environment from scratch, or if you use Windows, [cloud9](https://c9.io/) may be a good choice. 
 
 ## Installing Ruby on Rails
 
