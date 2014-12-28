@@ -20,5 +20,5 @@ _Only if you are going to develop the HSpec Server_
 
 ```
 sudo apt-get install ghc cabal-install
-ghc cabal-install 
+cabal update
 ```
