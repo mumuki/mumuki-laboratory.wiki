@@ -31,29 +31,18 @@ bundle install
 ## Locally 
 ```
 sudo apt-get install postgresql
+sudo service postgresql start
+sudo su postgres
+psql
+create role mumuki with createdb login password 'mumuki';
+CTRL + D
 ```
 
 ## On Cloud9
 
-```
-sudo apt-get install postgresql
-sudo service postgresql start
-sudo su postgres
-psql
-```
-
-Now execute the following steps: http://stackoverflow.com/questions/16736891/pgerror-error-new-encoding-utf8-is-incompatible
-
-And also create the db: 
-
-```  
-create role mumuki with createdb login password 'mumuki';
-ctrl D
-exit
-```
-
-Then execute the following steps: http://stackoverflow.com/questions/26545746/cloud9-postgres
-
+It is the same, but, before right creating the mumuki role, execute the following steps: 
+  * http://stackoverflow.com/questions/26545746/cloud9-postgres
+  * http://stackoverflow.com/questions/16736891/pgerror-error-new-encoding-utf8-is-incompatible
 
 # Installing Haskell Platform 
 
