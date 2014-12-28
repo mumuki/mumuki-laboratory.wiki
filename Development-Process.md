@@ -7,7 +7,7 @@ If you are spanish speaker, check whose links:
  * [Guía de Instalación de Rails](http://uqbar-wiki.org/index.php?title=Gu%C3%ADa_de_Instalaci%C3%B3n_de_Rails)
 
 If you are English Speaker, check: 
-  * (Gorails)[https://gorails.com/setup]
+  * [Gorails](https://gorails.com/setup)
 
 In any case, well, you know, internet is full of information there :stuck_out_tongue_closed_eyes:.
 
