@@ -1,6 +1,3 @@
-Development Environment Setup
-=============================
-
 # Installing Ruby and Rails
 
 ## Installing it locally
