@@ -27,13 +27,14 @@ sudo apt-get install postgresql
 
 ## Installing Haskell Platform 
 
-_Only if you are going to develop the HSpec Server_
+_Only if you are going to develop the HSpec Server, or run integration tests_
 
 ## Debian/Ubuntu:
 
 ```
 sudo apt-get install ghc cabal-install
 cabal update
+cabal install hspec
 ```
 
 # Installing in cloud9
