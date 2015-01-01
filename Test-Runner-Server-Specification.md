@@ -24,7 +24,7 @@ It expects a JSON as body, and must return a JSON too, and a status 200.
 
 ```json
 {
- "content":".. .the submission..."
+ "content":".. .the submission...",
  "test":"... the test code ..."
 }
 ```
@@ -33,7 +33,7 @@ It expects a JSON as body, and must return a JSON too, and a status 200.
 
 ```json
 {
-  "exit":"passed/failed"
+  "exit":"passed/failed",
   "out":"....the test runner raw output ...." 
 }
 ```
