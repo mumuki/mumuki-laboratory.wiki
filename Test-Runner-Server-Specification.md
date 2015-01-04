@@ -37,3 +37,7 @@ It expects a JSON as body, and must return a JSON too, and a status 200.
   "out":"....the test runner raw output ...." 
 }
 ```
+
+# Bootstrap the process
+
+Developing a server is not complex, but a little tedious. If you just need to concatenate strings for compiling your submission, and running a command for running the tests, then you should use [MumuKit](https://github.com/flbulgarelli/mumukit). It is a gem for building simple test runner servers, using sinatra. 
