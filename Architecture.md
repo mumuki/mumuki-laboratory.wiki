@@ -13,5 +13,5 @@ Those servers are aimed to be generic, so that they could be used outside the sc
 
 We want to make those servers easily pluggable, providing each one test running capabilities, and metadata consumed by the ruby app. 
 
-In order to keep thing simple, concerns like load balancing for test servers is resposibility of each server. We could move that logic to the mumuki core in the future. 
+In order to keep things simple, concerns like load balancing for test servers is resposibility of each server. We could move that logic to the mumuki core in the future. 
 
