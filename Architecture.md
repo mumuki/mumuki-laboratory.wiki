@@ -8,6 +8,7 @@ Mumuki consist of a [main server](https://github.com/uqbar-project/mumuki), writ
 Then we have test runners servers:
    * [HSpec (Haskell) server](https://github.com/uqbar-project/mumuki-hspec-server)
    * [PLUnit (Prolog) server] (https://github.com/flbulgarelli/mumuki-plunit-server)
+   * [Rspec (Ruby) server] (https://github.com/aguspina/mumuki-rspec-server)
 
 Those servers are aimed to be generic, so that they could be used outside the scope of Mumuki.   
 
