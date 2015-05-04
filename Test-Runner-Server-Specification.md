@@ -34,6 +34,16 @@ It expects a JSON as body, and must return a JSON too, and a status 200.
 }
 ```
 
+Some details:
+
+* content is just the plain submission of the user, as-is. 
+* test is just the plain test code associated to the exercise
+* extra is just the plain - optional - extra code associated to the exercise. 
+
+That means that in most cases the test runner will have to concatenate those three portions of text and send the result - aka compilation - to the underlying test runner. In other the compilation is more complex and requires the addition of imports or special directives. Eg:
+
+* Haskell tests require some import statements - that placed before the code portions - and a main method - that must be placed after the content in order to allow content to declare extra imports. 
+
 ## Expected output:
 
 ```json
@@ -46,6 +56,7 @@ It expects a JSON as body, and must return a JSON too, and a status 200.
   ]
 }
 ```
+
 
 Servers are required to process content and test; extra code processing is important but not essential. Finally, processing expectations is optional. Returning an empty expectationResults array is fine in those cases.  
 
