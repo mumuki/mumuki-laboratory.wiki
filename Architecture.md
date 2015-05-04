@@ -16,3 +16,4 @@ We want to make those servers easily pluggable, providing each one test running 
 
 In order to keep things simple, concerns like load balancing for test servers is resposibility of each server. We could move that logic to the mumuki core in the future. 
 
+Test Runners are called synchronously from the platform - we know this should be modified but it just works by now.  
