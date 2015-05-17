@@ -26,6 +26,20 @@ Ruby commes bundled with cloud9, and since you have different VMs for each works
 bundle install
 ```
 
+#### Troubleshooting
+If you have an error similar to:
+
+```
+Your Ruby version is 2.1.5, but your Gemfile specified 2.0.0
+```
+
+You should install ruby 2.0.0 and set it as default:
+
+```
+rvm install ruby-2.0.0-p598
+rvm --default use 2.0.0
+```
+
 # Installing PostgreSQL
 
 ## Locally 
