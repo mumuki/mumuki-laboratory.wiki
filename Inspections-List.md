@@ -5,11 +5,11 @@ Here there is a - mostly comprhensive - list of all supported expectations:
 |Inspection|Supported languages|
 |----------|:------------------|
 |HasArity:_target_|Gobstones|
-|HasBinding|Gobstones|
+|HasBinding|Haskell, Prolog, Gobstones|
 |HasComposition|Haskell|
 |HasComprehension|Haskell|
 |HasConditional|Haskell|
-|HasDirectRecursion|Prolog|
+|HasDirectRecursion|Haskell, Prolog|
 |HasGuards|Haskell|
 |HasIf|Haskell|
 |HasLambda|Haskell|
@@ -24,5 +24,5 @@ Here there is a - mostly comprhensive - list of all supported expectations:
 |HasForall|Prolog|
 |HasFindall|Prolog|
 |HasNot|Prolog|
-|HasUsage:_target_|Gobstones|
+|HasUsage:_target_Haskell, Prolog, Gobstones|
 |HasWhile|Gobstones|
