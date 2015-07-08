@@ -7,6 +7,5 @@
 | Mocha (JS)       |   -   | JavaScript | false     | true          | false     |
 | Plunit (Prolog)  | 0.7.0 | Ruby     | false       | true          | true      |
 | Rspec  (Ruby)    | 0.7.0 | Ruby     | true        | false         | false     |
-| Rspec  (Ruby)    | 0.7.0 | Ruby     | true        | false         | false     |
 | Cspec  (C)       |  ?    | Ruby     | false       | false         | false     |
    
