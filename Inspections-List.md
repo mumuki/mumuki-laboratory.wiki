@@ -24,5 +24,5 @@ Here there is a - mostly comprhensive - list of all supported expectations:
 |HasForall|Prolog|
 |HasFindall|Prolog|
 |HasNot|Prolog|
-|HasUsage:_target_Haskell, Prolog, Gobstones|
+|HasUsage:_target_|Haskell, Prolog, Gobstones|
 |HasWhile|Gobstones|
