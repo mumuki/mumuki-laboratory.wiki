@@ -4,8 +4,8 @@ Here there is a - mostly comprhensive - list of all supported expectations:
 
 |Inspection|Supported languages|
 |----------|:------------------|
-|HasArity:_target_|Gobstones|
-|HasBinding|Haskell, Prolog, Gobstones|
+|HasArity:_target_|Gobstones, JavaScript|
+|HasBinding|Haskell, Prolog, Gobstones, JavaScript|
 |HasComposition|Haskell|
 |HasComprehension|Haskell|
 |HasConditional|Haskell|
@@ -24,5 +24,5 @@ Here there is a - mostly comprhensive - list of all supported expectations:
 |HasForall|Prolog|
 |HasFindall|Prolog|
 |HasNot|Prolog|
-|HasUsage:_target_|Haskell, Prolog, Gobstones|
+|HasUsage:_target_|Haskell, Prolog, Gobstones, JavaScript|
 |HasWhile|Gobstones|
