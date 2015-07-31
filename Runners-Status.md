@@ -7,6 +7,6 @@
 | Mocha (JS)       |   -   | JavaScript | false     | true          | false     | false               |
 | Plunit (Prolog)  | 0.7.0 | Ruby     | false       | true          | true      | false               |
 | Rspec  (Ruby)    | 0.7.0 | Ruby     | true        | false         | false     | false               |
-| Java8  (C)       | 0.7.0 | Ruby     | false       | false         | false     | false               |
+| Junit (Java8)    | 0.7.0 | Ruby     | false       | false         | false     | false               |
 | Cspec  (C)       |  ?    | Ruby     | false       | false         | false     | false               |
    
