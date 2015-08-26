@@ -3,7 +3,7 @@
 | Runner | Mumukit version | Language | Structured? | Expectations? | Feedback? | Secured Request?    |
 |:------:|:---------------:|:--------:|:-----------:|:-------------:|:----------|---------------------|
 | Gobstones |  0.6.0       | Ruby     | false       | true          | false     | true                |
-| Hspec (Haskell)  |   -   | Haskell  | false       | true          | false     | true                |
+| Hspec (Haskell)  |   -   | Haskell  | true        | true          | false     | true                |
 | Mocha (JS)       |   -   | JavaScript | false     | true          | false     | true                |
 | Plunit (Prolog)  | 0.7.0 | Ruby     | false       | true          | true      | false               |
 | Rspec  (Ruby)    | 0.7.0 | Ruby     | true        | false         | false     | false               |
