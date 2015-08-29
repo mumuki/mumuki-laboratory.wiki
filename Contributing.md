@@ -7,4 +7,4 @@ Here are a few things you should consider:
   - prepend the issue number, like: `210-no-submissions`
   - include a hash (#) and the issue number in any part of the name, like: `feature-#210-no-submissions`
 3. Push the new branch, so everybody knows that you're working on that.
-4. Start a pull request, including the [special keyword syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) (eg. `fixes #210` or `closes #210`) in its body.
+4. Start a pull request, including the [special keyword syntax](https://help.github.com/articles/closing-issues-via-commit-messages/) (eg. `fixes #210` or `closes #210`) in its body. Please give us a little explanation about what you've done, including a screenshot of the UI if it changed.
