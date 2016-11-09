@@ -1,5 +1,4 @@
 Welcome to the Mumuki wiki!
 ===========================
 
-Here you will find information about the [[Project Goals]], [[Development Process]], [[Architecture]], [[Platform Usage]]... and all the rest!
-
+This Wiki has been deprecated. Please have a look at README. If it is not enough, have a look a http://mumuki.github.io 
